@@ -5,7 +5,7 @@ import { MessageService } from '../../services/message.service';
 @Component({
   selector: 'app-new-wallet',
   templateUrl: './new-wallet.component.html',
-  styleUrls: ['./new-wallet.component.css']
+  styleUrls: ['./new-wallet.component.scss']
 })
 export class NewWalletComponent implements OnInit {
   @Input() pwd = '';
