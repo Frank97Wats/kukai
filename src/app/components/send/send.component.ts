@@ -31,7 +31,7 @@ export class SendComponent implements OnInit {
   sendTransaction() {
     const pwd = this.password;
     this.password = '';
-    if (this.validInput()) {
+    if (this.validInput(pwd)) {
       // Clear form
       const toPkh = this.toPkh;
       let amount = this.amount;
@@ -47,13 +47,15 @@ export class SendComponent implements OnInit {
       // Send
     }
   }
-  validInput() {
+  validInput(pwd: string) {
     if (!this.toPkh || this.toPkh.length !== 36) {
       this.messageService.add('invalid reciever address');
     } else if (!Number(this.amount) && this.amount && this.amount !== '0') {
       this.messageService.add('invalid amount');
     } else if (!Number(this.fee) && this.fee && this.fee !== '0') {
       this.messageService.add('invalid fee');
+    } else if (!pwd || pwd === '') {
+      this.messageService.add('Password needed');
     } else {
       return true;
     }
