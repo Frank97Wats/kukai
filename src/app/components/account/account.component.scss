@@ -1,0 +1,18 @@
+#content {
+    display: flex; 
+    min-height: 100vh;
+    min-width: 85vw;
+    // width: 100%;
+    // max-width: 85vw;
+}
+.center-content {
+    margin: 10vh auto 0px auto;
+}
+.card-title {
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.125);
+}
+
+.card-text{
+    padding-top: 2rem;
+}
