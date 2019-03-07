@@ -26,7 +26,7 @@ h4 {
 }
 
 .row-subheading {
-    min-width: 1000px;
+    min-width: 992;
 }
 
 //btn-second
@@ -85,33 +85,8 @@ h4 {
     font-size: 1.2rem;
 }
 
-.col-header {
-    background-color: #fde19b;
-}
-
-.row-buttons {
-    padding-top: 5px;
-}
-
-.col-border {
-    padding-top: 0.4em;
-    padding-bottom: 0.4em;
-}
-
-.min-size-address-cell {
-    min-width: 380px;  // 388px;
-}
-
-.min-size-other-cell {
-    min-width: 180px;  // 188px;
-}
-
-.margin-left {
-    margin-left: 1rem;
-}
-
-.no-margin {
-    margin-bottom: 0rem //default at 1rem
+.col-bakers-list {
+    text-align: right;
 }
 
 
