@@ -12,7 +12,7 @@ const _CONSTANTS: Constants = {
   NAME: 'Testnet / Ghostnet',
   TEZOS_DOMAIN: {
     CONTRACT: 'KT1WffvKqRGaPtVWYR1ZkG2GQY42B7a8x3kk',
-    TOP_DOMAINS: ['ith']
+    TOP_DOMAINS: ['gho']
   },
   MAINNET: false,
   NODE_URL: 'https://ghostnet.ecadinfra.com',
